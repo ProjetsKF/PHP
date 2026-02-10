@@ -8,10 +8,10 @@ $message_type = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     // 1. Récupération et nettoyage des données
-    $first_name = trim($_POST['first_name'] ?? '');
-    $last_name  = trim($_POST['last_name'] ?? '');
-    $email      = trim($_POST['email'] ?? '');
-    $password   = $_POST['password'] ?? '';
+    $first_name = trim($_POST['first_name'] );
+    $last_name  = trim($_POST['last_name'] );
+    $email      = trim($_POST['email'] );
+    $password   = $_POST['password'] ;
     $role_id    = isset($_POST['role_id']) ? (int) $_POST['role_id'] : 0;
 
     // 2. Vérification des champs obligatoires

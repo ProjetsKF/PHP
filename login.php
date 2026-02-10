@@ -7,8 +7,8 @@ $message_type = '';
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
-    $email    = trim($_POST['email'] ?? '');
-    $password = $_POST['password'] ?? '';
+    $email    = trim($_POST['email'] );
+    $password = $_POST['password'] ;
 
     if ($email && $password) {
 

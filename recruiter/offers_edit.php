@@ -41,11 +41,11 @@ if (!$offer) {
 /* Traitement du formulaire */
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
-    $title         = trim($_POST['title'] ?? '');
-    $description   = trim($_POST['description'] ?? '');
-    $contract_type = trim($_POST['contract_type'] ?? '');
-    $location      = trim($_POST['location'] ?? '');
-    $expiration    = $_POST['expiration_date'] ?? '';
+    $title         = trim($_POST['title'] );
+    $description   = trim($_POST['description'] );
+    $contract_type = trim($_POST['contract_type'] );
+    $location      = trim($_POST['location'] );
+    $expiration    = $_POST['expiration_date'] ;
 
     if ($title && $description && $contract_type && $location && $expiration) {
 

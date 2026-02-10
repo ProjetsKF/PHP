@@ -62,7 +62,7 @@ $offers = $stmt->fetchAll();
             <div class="card">
                 <div class="card-content">
                     <span class="card-title">
-                        <i class="material-icons left">post_add</i> Offres
+                        <i class="material-icons left"></i> Offres
                     </span>
                     <a href="offers_create.php">Créer et gérer les offres d’emploi.</a>
                 </div>
@@ -73,9 +73,10 @@ $offers = $stmt->fetchAll();
             <div class="card">
                 <div class="card-content">
                     <span class="card-title">
-                        <i class="material-icons left">people</i> Candidatures
+                        <i class="material-icons left"></i> Candidatures
                     </span>
-                    <p>Consulter les candidatures reçues.</p>
+                    <a href="#">Consulter les candidatures reçues.</a>
+                   
                 </div>
             </div>
         </div>
@@ -118,12 +119,12 @@ $offers = $stmt->fetchAll();
                         <td>
                             <a href="../recruiter/offers_edit.php?id=<?= $offer['id'] ?>"
                                class="blue-text">
-                                <i class="material-icons">edit</i>
+                                <i class="material-icons">Modifier</i>
                             </a>
                             <a href="../recruiter/offers_delete.php?id=<?= $offer['id'] ?>"
                                class="red-text"
                                onclick="return confirm('Supprimer cette offre ?');">
-                                <i class="material-icons">delete</i>
+                                <i class="material-icons">Supprimer</i>
                             </a>
                         </td>
                     </tr>
