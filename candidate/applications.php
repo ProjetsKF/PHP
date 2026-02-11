@@ -117,7 +117,7 @@ $applications = $stmt->fetchAll();
                                 <?= htmlspecialchars($app['status']) ?>
                             </span>
                         </td>
-<td><?= htmlspecialchars($app['applied_at'] ?? '-') ?></td>
+<td><?= htmlspecialchars($app['applied_at'] ) ?></td>
                     </tr>
                 <?php endforeach; ?>
             </tbody>

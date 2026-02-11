@@ -9,7 +9,7 @@ if (!isset($_SESSION['user_id']) || $_SESSION['role_id'] != 3) {
 }
 
 /* Vérifier l’ID de la candidature */
-$application_id = (int)($_GET['application_id'] ?? 0);
+$application_id = (int)($_GET['application_id'] );
 if (!$application_id) {
     header('Location: offers.php');
     exit;

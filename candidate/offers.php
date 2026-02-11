@@ -37,6 +37,7 @@ $stmt->execute([
 ]);
 
 $offers = $stmt->fetchAll();
+$compteur=0;
 ?>
 
 
@@ -72,6 +73,7 @@ $offers = $stmt->fetchAll();
         <table class="highlight responsive-table">
             <thead>
                 <tr>
+                    <th>N°</th>
                     <th>Titre</th>
                     <th>Contrat</th>
                     <th>Lieu</th>
@@ -81,8 +83,9 @@ $offers = $stmt->fetchAll();
                 </tr>
             </thead>
             <tbody>
-<?php foreach ($offers as $offer) : ?>
+<?php foreach ($offers as $offer) : $compteur++; ?>
     <tr>
+        <td><?= htmlspecialchars($compteur) ?></td>
         <td><?= htmlspecialchars($offer['title']) ?></td>
         <td><?= htmlspecialchars($offer['contract_type']) ?></td>
         <td><?= htmlspecialchars($offer['location']) ?></td>
