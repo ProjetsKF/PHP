@@ -36,7 +36,10 @@ $stmt->execute([
 ]);
 
 $offers = $stmt->fetchAll();
+<<<<<<< HEAD
 $compteur=0;
+=======
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -71,7 +74,11 @@ $compteur=0;
                     <span class="card-title">
                         <i class="material-icons left"></i> Offres
                     </span>
+<<<<<<< HEAD
                     <a href="offres.php">Créer et gérer les offres d’emploi.</a>
+=======
+                    <a href="#">Créer et gérer les offres d’emploi.</a>
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
                 </div>
             </div>
         </div>
@@ -82,7 +89,11 @@ $compteur=0;
                     <span class="card-title">
                         <i class="material-icons left"></i> Supervision candidatures
                     </span>
+<<<<<<< HEAD
                     <a href="statistiques.php">Statistiques et activités des recruteurs.</a>
+=======
+                    <a href="#">Statitstiques et activités des recruteurs.</a>
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
                    
                 </div>
             </div>
@@ -94,7 +105,11 @@ $compteur=0;
                     <span class="card-title">
                         <i class="material-icons left"></i> Gestion des utilisateurs
                     </span>
+<<<<<<< HEAD
                     <a href="register.php">Créer un compte.</a>
+=======
+                    <a href="#">Créer un compte.</a>
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
                    
                 </div>
             </div>
@@ -118,7 +133,10 @@ $compteur=0;
         <table class="highlight responsive-table">
             <thead>
                 <tr>
+<<<<<<< HEAD
                     <th>N°</th>
+=======
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
                     <th>Titre</th>
                     <th>Contrat</th>
                     <th>Lieu</th>
@@ -128,10 +146,15 @@ $compteur=0;
                 </tr>
             </thead>
             <tbody>
+<<<<<<< HEAD
 <?php foreach ($offers as $offer) : $compteur++; ?>
 
     <tr>
         <td><?= htmlspecialchars($compteur) ?></td>
+=======
+<?php foreach ($offers as $offer) : ?>
+    <tr>
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
         <td><?= htmlspecialchars($offer['title']) ?></td>
         <td><?= htmlspecialchars($offer['contract_type']) ?></td>
         <td><?= htmlspecialchars($offer['location']) ?></td>
@@ -144,14 +167,22 @@ $compteur=0;
                 </button>
             <?php else : ?>
                  <a href="apply.php?id=<?= (int)$offer['id'] ?>"
+<<<<<<< HEAD
                    class="btn-small green"
+=======
+                   class="btn-small teal"
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
                    onclick="return confirm('Voulez-vous vraiment activer cette offre ?');">
                     Activer
                 </a>
 
 
                 <a href="apply.php?id=<?= (int)$offer['id'] ?>"
+<<<<<<< HEAD
                    class="btn-small orange"
+=======
+                   class="btn-small teal"
+>>>>>>> 17878b67df10e8770a472bd9246ec9feef0f855c
                    onclick="return confirm('Voulez-vous vraiment desactiver cette offre ?');">
                     Desactiver
                 </a>
